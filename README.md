@@ -15,6 +15,12 @@ Deep teal background, warm tan text, and the muted sage/cyan syntax colors from
 omarchy theme install https://github.com/SaifOmar/omarchy-skeptic-theme.git
 ```
 
+Or via the [Omarchy Theme Marketplace](https://themes.omarchy.org) once listed:
+
+```bash
+omarchy theme install skeptic
+```
+
 ## Credits
 
 - Based on [naysayer-theme.el](https://github.com/nickav/naysayer-theme.el)
@@ -40,4 +46,4 @@ Blow's compiler livestreams.
 
 ## License
 
-GPL-3.0 — same as the original naysayer-theme.el. See [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE).
